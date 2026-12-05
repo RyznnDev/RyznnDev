@@ -1,6 +1,6 @@
 <!-- Banner Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e293b&height=200&section=header&text=Hi%20there,%20I'm%20Rian!%20👋&fontSize=42&fontColor=38bdf8&animation=fadeIn&fontAlignY=38&desc=Informatics%20Student%20|%20Full-Stack%20Developer%20|%20Cybersecurity%20Enthusiast&descAlignY=60&descSize=16" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e293b&height=200&section=header&text=Hi%20there,%20I'm%20Ryan!%20👋&fontSize=42&fontColor=38bdf8&animation=fadeIn&fontAlignY=38&desc=Informatics%20Student%20|%20Full-Stack%20Developer%20|%20Cybersecurity%20Enthusiast&descAlignY=60&descSize=16" width="100%" />
 </div>
 
 <!-- Typing SVG Animation -->
@@ -13,10 +13,8 @@
 ---
 
 ### 🧑‍💻 Tentang Saya
-- 🎓 Mahasiswa **Informatika** di **Universitas Teknologi Yogyakarta (UTY)**
-- 💻 Tertarik pada **Software Engineering**, **Linux System Administration**, dan **Cybersecurity**
-- 🛠️ Terbiasa bekerja di lingkungan **Linux (Fedora/Debian/Kali)** maupun **Windows**
-- 🌱 Saat ini sedang mendalami arsitektur aplikasi web modern, C++, dan keamanan jaringan
+- 🎓 Mahasiswa **Informatika** di **Universitas Teknologi Yogyakarta**
+- 💻 Tertarik pada **Software Engineering**,  dan **Cybersecurity**
 
 ---
 

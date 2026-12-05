@@ -50,12 +50,6 @@
 
 ---
 
-### 📌 Featured Projects
-* **[Inventory & Stock Management System](#)** — Aplikasi manajemen inventaris berbasis Laravel & MySQL dengan fitur *role-based access control*.
-* **[Desktop Task Manager (Qt/C++)](#)** — Aplikasi produktivitas desktop ringan yang dibangun menggunakan C++ dan framework Qt.
-* **[WhatsApp Automation Bot](#)** — Bot otomatisasi grup berbasis Node.js dengan fitur moderasi dan integrasi utilitas.
-
----
 
 ### 🌐 Connect With Me
 [![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=About.me&logoColor=white)](#)

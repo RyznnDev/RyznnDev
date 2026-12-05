@@ -1,13 +1,36 @@
 <!-- Banner Header -->
+<!-- Custom SVG Banner with Grid & Glow -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e293b&height=200&section=header&text=Hi%20there,%20I'm%20Ryan!%20👋&fontSize=42&fontColor=38bdf8&animation=fadeIn&fontAlignY=38&desc=Informatics%20Student%20|%20Junior%20CyberSecurity&descAlignY=60&descSize=16" width="100%" />
+  <svg width="100%" height="210" viewBox="0 0 900 210" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#090d16" />
+        <stop offset="50%" stop-color="#111c3a" />
+        <stop offset="100%" stop-color="#1e1b4b" />
+      </linearGradient>
+      <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#38bdf8" />
+        <stop offset="50%" stop-color="#818cf8" />
+        <stop offset="100%" stop-color="#c084fc" />
+      </linearGradient>
+      <pattern id="gridPattern" width="32" height="32" patternUnits="userSpaceOnUse">
+        <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#38bdf8" stroke-opacity="0.12" stroke-width="1" />
+      </pattern>
+      <radialGradient id="glowLeft" cx="15%" cy="30%" r="45%">
+        <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28" />
+        <stop offset="100%" stop-color="#090d16" stop-opacity="0" />
+      </radialGradient>
+      <radialGradient id="glowRight" cx="85%" cy="70%" r="45%">
+        <stop offset="0%" stop-color="#c084fc" stop-opacity="0.25" />
+        <stop offset="100%" stop-color="#090d16" stop-opacity="0" />
+      </radialGradient>
+    </defs>
+  </svg>
 </div>
 
-<!-- Typing SVG Animation -->
+<!-- Typing SVG Animation (pakai '+' sebagai spasi agar tidak terpotong) -->
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Full-Stack+Web+%26+Desktop+Applications;Exploring+Linux+Administration+%26+Networking;Learning+Offensive+%26+Defensive+Cybersecurity" alt="Typing SVG" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+Full-Stack+Web+and+Desktop+Apps;Exploring+Linux+Administration+and+Networking;Practicing+Cybersecurity+and+System+Design" alt="Typing SVG" />
 </div>
 
 ---
